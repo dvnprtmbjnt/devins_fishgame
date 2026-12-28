@@ -22,3 +22,14 @@ A 2D Pygame arcade game where you control an aquarium fish to catch falling pell
     ├── ikan_1.png
     ├── ikan_2.png
     └── ikan_3.png
+
+## How to Run
+Open your Command Prompt, tne enter these commands:
+pip install pygame
+python catch_fish_game/catch_fish_game.py
+
+Note: You can skip the first command if you already have pygame installed in your computer.
+
+## Gameplay Preview
+<img width="597" height="470" alt="Screenshot 2026-12-28 233024" src="https://github.com/user-attachments/assets/57e551d0-8be5-4b74-a5fb-b46d6427c108" />
+<img width="584" height="472" alt="Screenshot 2026-12-28 233504" src="https://github.com/user-attachments/assets/e0dcecbf-38a4-4c3c-a5ca-fefc65e64522" />
